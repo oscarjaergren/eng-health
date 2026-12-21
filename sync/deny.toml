@@ -1,5 +1,10 @@
 [advisories]
 version = 2
+ignore = [
+    # chrono is unmaintained, not vulnerable. Used for timestamps and date maths; move to jiff
+    # if a real advisory lands.
+    { id = "RUSTSEC-2026-0543", reason = "unmaintained only; replace with jiff on a real advisory" },
+]
 
 [licenses]
 version = 2
